@@ -1,0 +1,16 @@
+{
+  "name": "complaint-blockchain",
+  "version": "1.0.0",
+  "description": "Decentralised Complaint Registration System",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.6"
+  },
+  "main": "hardhat.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
